@@ -1,8 +1,11 @@
 # Welcome to the CSrc wiki!
+***
 ## who is IdleFishEngineer(short for IFE)？
 ### Introductions:
-A green_hand network_java engineer;
-Prefer C than java(for now);
-Like galgame VERY VERY very VERY much;
-Future's dream is making WELL-KNOWN galgame;
+1. #### A green_hand javaWeb engineer;
+1. #### Prefer C than java(**may for now**);
+1. #### Like _galgame_ **VERY VERY** very **VERY** much;
+1. #### Future's dream is making **WELL-KNOWN** _galgame_;
+
+
 
